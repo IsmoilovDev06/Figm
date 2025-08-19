@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body, html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #fefbf1;
+      font-family: "Roboto", sans-serif;
+      font-weight: 400;
+}
+
+nav,ul{
+    color: #703412;
+    list-style-type: none;
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+main{
+   padding: 72px 380px;
+   color: #703412;
+}
+main h1{
+    font-size: 80px;
+    width: 848px;
+}
+main h2{
+    font-size: 32px;
+    width: 571px;
+}
+.card img{
+   width: 312px;
+   border-radius: 8px;
+}
+
+.card{
+    padding: 72px 380px;
+    display: grid;
+    grid-template-columns: repeat(3,  1fr);
+    row-gap: 50px;
+}
+
+footer{
+    background-color: rgb(0, 104, 0);
+    color: white;
+    height: 800px;
+}
+.sarik{
+    margin-left: 30px;
+    margin-top: 29px;
+}
+.sarik2{
+    margin-left: 25px;
+    margin-top: 30px;
+}
+.box{
+    margin-left: 25px;
+    margin-top: 15px;
+}
+.box2{
+    margin-left: 280px;
+    margin-top: -215px;
+}
+.box3{
+    margin-left: 500px;
+    margin-top: -70px;
+}
+
+.box4{
+    margin-left: 800px;
+    margin-top: -60px;
+}
+hr{
+    margin-top: 450px;
+}
+.sarik3{
+    margin-left: 20px;
+}
